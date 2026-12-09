@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "https://gfa0e22782ec17c-mushaf.adb.me-jeddah-1.oraclecloudapps.com/ords/r/mushaf/qouran/"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://gfa0e22782ec17c-mushaf.adb.me-jeddah-1.oraclecloudapps.com/:path*"
+    }
+  ]
+}
